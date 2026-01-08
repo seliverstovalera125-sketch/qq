@@ -1,0 +1,51 @@
+{
+    "bot": {
+        "presence": {
+            "status": "online",
+            "activities": [{
+                "name": "Pixelmon",
+                "type": "WATCHING"
+            }]
+        }
+    },
+    "minecraft": {
+        "servers": [{
+            "name": "PixelmonFlamacy",
+            "ip": "26.18.48.115",
+            "port": 25565,
+            "channelId": "1371950649675092151",
+            "messageId": "1361782035923992848",
+            "updateInterval": 30000,
+            "display": {
+                "type": "banner",
+                "banner": {
+                    "url": "https://cdn.discordapp.com/attachments/1361027416272797959/1361766298492866701/standard.gif?ex=67fff331&is=67fea1b1&hm=a49eee30b71b4252a57c3ac1c19f4d60651ca1959d0e8cde39cbc8f55bfc65fd&",
+                    "enabled": true
+                },
+                "chart": {
+                    "enabled": true,
+                    "historyHours": 24,
+                    "color": "#3498db"
+                },
+                "showNextUpdate": true
+            }
+        }]
+    },
+    "embed": {
+        "colors": {
+            "online": "#00ff00",
+            "offline": "#ff0000"
+        },
+        "title": "🎮 Minecraft Server Status",
+        "footer": {
+            "text": "Made with ❤️ by Team BLK",
+            "iconURL": "https://github.com/BLKOFFICIAL.png"
+        }
+    },
+    "credits": {
+        "author": "Team BLK",
+        "youtube": "https://www.youtube.com/@team_blk_official",
+        "discord": "adithyadev.blk",
+        "github": "https://github.com/BLKOFFICIAL"
+    }
+}
